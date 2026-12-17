@@ -534,8 +534,9 @@ def head(title, desc, fname="index.html", p=""):
 <link rel="manifest" href="/site.webmanifest">
 <script>var __pp=location.pathname,__pq=__pp.slice(-11)==='/index.html'?__pp.slice(0,-10):__pp.slice(-5)==='.html'?__pp.slice(0,-5):__pp;if(__pq!==__pp)history.replaceState(null,'',__pq+location.search+location.hash);</script>
 <link rel="apple-touch-icon" href="/img/apple-touch.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="{p}fonts/poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{p}fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{p}css/fonts.css">
 <link rel="stylesheet" href="{p}css/tw.css">
 <link rel="stylesheet" href="{p}css/site.css?v=20261119b">
 </head>
@@ -816,7 +817,7 @@ BODY_PRIVACY = """<div id="ptc-main">
 
       <h3 class="ptc-reveal">Third parties</h3>
       <p class="ptc-reveal">The site is hosted on GitHub Pages, which records standard server access logs
-      including IP addresses. Typefaces load from Google Fonts. If you press play on the showreel, the video is
+      including IP addresses. Typefaces are served from this site itself. If you press play on the showreel, the video is
       served by YouTube, which may set cookies and record the view under its own policy. If the contact form is
       connected, submissions are delivered through a form-handling service. If you accept advertising cookies,
       Meta Platforms receives the data described above and processes it under its own data policy. Each of these
